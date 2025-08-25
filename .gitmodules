@@ -1,0 +1,21 @@
+[submodule "k8s-mongodb"]
+	path = k8s-mongodb
+	url = https://github.com/rollinhand/k8s-mongodb
+[submodule "k8s-postgres"]
+	path = k8s-postgres
+	url = https://github.com/rollinhand/k8s-postgres
+[submodule "k8s-mysql"]
+	path = k8s-mysql
+	url = https://github.com/rollinhand/k8s-mysql
+[submodule "k8s-spark-jupyter"]
+	path = k8s-spark-jupyter
+	url = https://github.com/rollinhand/k8s-spark-jupyter
+[submodule "k8s-neo4j"]
+	path = k8s-neo4j
+	url = https://github.com/rollinhand/k8s-neo4j
+[submodule "k8s-airflow"]
+	path = k8s-airflow
+	url = https://github.com/rollinhand/k8s-airflow
+[submodule "k8s-redis"]
+	path = k8s-redis
+	url = https://github.com/rollinhand/k8s-redis
